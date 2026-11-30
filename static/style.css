@@ -1,0 +1,89 @@
+body {
+	font-family: Arial, sans-serif;
+	max-width: 800px;
+	margin: 30px auto;
+	background: #ffffff;
+	color: #3b1e23;
+	padding: 20px;
+}
+
+.card {
+	background: #ffffff;
+	padding: 15px;
+	margin-bottom: 15px;
+	border-radius: 8px;
+	border: 1px solid #d6c3a5;
+	box-shadow: 0 2px 4px rgba(107, 29, 47, 0.08);
+}
+
+.lot-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.delete-form {
+	margin: 0;
+}
+
+input {
+	padding: 8px 14px;
+	margin: 5px 2px;
+	border-radius: 14px;
+	border: 1px solid #c9b293;
+	background: #ffffff;
+	color: #3b1e23;
+}
+
+input:focus {
+	outline: none;
+	border-color: #6b1d2f;
+}
+
+button {
+	padding: 8px 16px;
+	margin: 5px 2px;
+	cursor: pointer;
+	background: #6b1d2f;
+	color: #f7efe2;
+	border: 1px solid #4a101d;
+	border-radius: 14px;
+	font-weight: bold;
+}
+
+button:hover {
+	background: #802338;
+}
+
+button.danger {
+	background: #6b1d2f;
+	color: #f7efe2;
+	border: 1px solid #4a101d;
+}
+
+button.danger:hover {
+	background: #802338;
+}
+
+button.finish {
+	background: #521322;
+	color: #f7efe2;
+	border: 1px solid #360a14;
+	font-size: 16px;
+	padding: 10px 20px;
+	width: 100%;
+	border-radius: 16px;
+}
+
+button.finish:hover {
+	background: #6b1d2f;
+}
+
+.msg {
+	padding: 10px;
+	background: #ffffff;
+	color: #521322;
+	border: 1px solid #6b1d2f;
+	margin-bottom: 15px;
+	border-radius: 4px;
+}
